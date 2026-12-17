@@ -234,7 +234,6 @@ Specified and directed by Mohamed Ben Lakhoua; built by AI coding agents against
 **Author:** Mohamed Ben Lakhoua  
 **Org:** [github.com/metafive-ai](https://github.com/metafive-ai)  
 **LinkedIn:** [linkedin.com/in/benlakhoua](https://linkedin.com/in/benlakhoua)  
-**Email:** [mo@metafive.ai](mailto:mo@metafive.ai)
 
 ---
 
