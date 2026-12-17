@@ -49,4 +49,4 @@ pytest tests/ -v
 - Example: `feat: add support for spot instance recommendations`
 
 ## Code of Conduct
-Be respectful and constructive. Please report unacceptable behavior to [mohamed@metafive.ai](mailto:mohamed@metafive.ai).
+Be respectful and constructive. Please report unacceptable behavior privately to a repository maintainer.
